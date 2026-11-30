@@ -387,20 +387,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
   fill: none;
   stroke: var(--gold);
   stroke-width: 1.2;
-  opacity: .55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .6;
   pointer-events: none;
+}
+.hero-lines .glow {
+  stroke: var(--gold-1);
+  stroke-width: 2;
+  filter: drop-shadow(0 0 4px var(--gold-1)) drop-shadow(0 6px 10px rgb(241 220 160 / .6));
 }
 @media (prefers-reduced-motion: no-preference) {
   .hero-lines path {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
-    animation: draw 2.6s var(--ease-out) forwards;
+    animation: draw 2.4s var(--ease-out) forwards;
+    animation-delay: calc(var(--i, 0) * .22s + .2s);
   }
-  .hero-lines path:nth-child(2) { animation-delay: .3s; }
-  .hero-lines path:nth-child(3) { animation-delay: .5s; }
-  .hero-lines path:nth-child(4) { animation-delay: .8s; }
-  .hero-lines path:nth-child(5) { animation-delay: .2s; }
-  .hero-lines path:nth-child(6) { animation-delay: 1s; }
 }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
