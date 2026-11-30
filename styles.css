@@ -412,8 +412,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 1199px) {
   .hero-lines { opacity: .5; }
 }
-@media (max-width: 699px) {
-  .hero-lines { height: auto; width: 92vw; max-width: none; right: 4vw; bottom: 5rem; opacity: .35; }
+/* En celulares no se muestra el dibujo */
+@media (max-width: 767px) {
+  .hero-lines { display: none; }
 }
 
 .hero-content {
