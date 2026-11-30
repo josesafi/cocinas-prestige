@@ -998,7 +998,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-top: 1px solid var(--line);
   font-size: .82rem;
   color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 2rem;
 }
+@media (min-width: 700px) {
+  /* Deja espacio para que el botón flotante de WhatsApp no tape el crédito */
+  .footer-legal { padding-bottom: 6rem; }
+}
+.credit a {
+  color: var(--gold-1);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgb(201 164 92 / .4);
+  transition: border-color .3s;
+}
+.credit a:hover { border-color: var(--gold-1); }
 
 /* ---------- WhatsApp flotante ---------- */
 .wa-float {
