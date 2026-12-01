@@ -890,6 +890,48 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .cta-inner p { color: rgb(244 239 230 / .85); font-size: 1.15rem; }
 .cta-inner .hero-actions { justify-content: center; }
 
+/* ---------- Preguntas frecuentes ---------- */
+.faq { max-width: 880px; }
+.faq .section-head { margin-inline: auto; text-align: center; }
+.faq .section-head .eyebrow::before { display: none; }
+.faq-list { display: grid; gap: .8rem; }
+.faq-list details {
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  transition: border-color .3s;
+}
+.faq-list details[open] { border-color: rgb(201 164 92 / .45); }
+.faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after {
+  content: "+";
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 1px solid rgb(201 164 92 / .5);
+  color: var(--gold-1);
+  font-size: 1.2rem;
+  font-weight: 400;
+  transition: rotate .3s var(--ease-out);
+}
+.faq-list details[open] summary::after { rotate: 45deg; }
+.faq-list summary:hover { color: var(--gold-1); }
+.faq-list details p { padding: 0 1.5rem 1.4rem; color: var(--muted); }
+
 /* ---------- Contacto ---------- */
 .contact {
   display: grid;
